@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Engine and characters demo</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; font: 600 14px system-ui, sans-serif; }
+      #game { position: fixed; inset: 0; }
+      #panel { position: absolute; left: 8px; right: 8px; top: 8px; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; }
+      #panel button, #info { pointer-events: auto; font: inherit; padding: 6px 10px; border: 1px solid #6b7896; border-radius: 6px; background: #fff; color: #17213d; }
+      #info { font-weight: 400; font-variant-numeric: tabular-nums; }
+    </style>
+    <script type="module" src="/src/dev/engine-demo.ts"></script>
+  </head>
+  <body>
+    <div id="game"><div id="panel"></div></div>
+  </body>
+</html>

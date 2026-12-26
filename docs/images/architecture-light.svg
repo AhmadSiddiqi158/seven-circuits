@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 800" width="960" height="800" role="img" aria-label="One codebase makes two things. The website: a server on Google Cloud Run sends the game to a visitor's browser, where it runs, and writes one log line for each new browser. The iPhone app: all files are inside the app, which works without the internet. Its privacy and support pages are on GitHub Pages." font-family="Helvetica, Arial, sans-serif"><title>How Seven Circuits works</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17213D"/></marker></defs><rect width="960" height="800" fill="#EAF1F4"/>
+<rect x="20" y="20" width="920" height="146" rx="6" fill="#FFFFFF" stroke="#17213D" stroke-width="2"/>
+<text x="38" y="51" font-size="19" font-weight="700" fill="#17213D">This repository: one codebase</text>
+<rect x="38" y="66" width="280" height="84" rx="4" fill="none" stroke="#6B7896" stroke-dasharray="5 4"/>
+<text x="52" y="91" font-size="16" font-weight="700" fill="#17213D" text-anchor="start">docs/content.md</text>
+<text x="52" y="114" font-size="16" fill="#4A5675" text-anchor="start">Every dua and rule,</text>
+<text x="52" y="136" font-size="16" fill="#4A5675" text-anchor="start">with its source</text>
+<rect x="340" y="66" width="280" height="84" rx="4" fill="none" stroke="#6B7896" stroke-dasharray="5 4"/>
+<text x="354" y="91" font-size="16" font-weight="700" fill="#17213D" text-anchor="start">src/</text>
+<text x="354" y="114" font-size="16" fill="#4A5675" text-anchor="start">The game: 3D places,</text>
+<text x="354" y="136" font-size="16" fill="#4A5675" text-anchor="start">steps, words and films</text>
+<rect x="642" y="66" width="280" height="84" rx="4" fill="none" stroke="#6B7896" stroke-dasharray="5 4"/>
+<text x="656" y="91" font-size="16" font-weight="700" fill="#17213D" text-anchor="start">src/app-info.ts</text>
+<text x="656" y="114" font-size="16" fill="#4A5675" text-anchor="start">The privacy and</text>
+<text x="656" y="136" font-size="16" fill="#4A5675" text-anchor="start">support texts</text>
+<rect x="20" y="246" width="600" height="534" rx="6" fill="#DCE7ED"/><rect x="640" y="246" width="300" height="534" rx="6" fill="#DCE7ED"/>
+<text x="38" y="278" font-size="19" font-weight="700" fill="#17213D" text-anchor="start">Website</text>
+<text x="658" y="278" font-size="19" font-weight="700" fill="#17213D" text-anchor="start">iPhone app</text>
+<line x1="320" y1="166" x2="320" y2="296" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="334" y="205" font-size="16" fill="#4A5675" text-anchor="start">Built with Vite, packed</text>
+<text x="334" y="226" font-size="16" fill="#4A5675" text-anchor="start">in a container</text>
+<line x1="790" y1="166" x2="790" y2="296" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="804" y="205" font-size="16" fill="#4A5675" text-anchor="start">Built with Vite,</text>
+<text x="804" y="226" font-size="16" fill="#4A5675" text-anchor="start">then Xcode</text>
+<rect x="38" y="298" width="564" height="132" rx="6" fill="#FFFFFF" stroke="#17213D" stroke-width="2"/>
+<text x="56" y="329" font-size="19" font-weight="700" fill="#17213D">Server on Google Cloud Run</text>
+<text x="56" y="355" font-size="16" fill="#4A5675">Sends the game’s files, and nothing else</text>
+<text x="56" y="378" font-size="16" fill="#4A5675">Limits the traffic for each hour</text>
+<text x="56" y="401" font-size="16" fill="#4A5675">Closes the website on a set date</text>
+<rect x="658" y="298" width="264" height="132" rx="6" fill="#FFFFFF" stroke="#17213D" stroke-width="2"/>
+<text x="676" y="329" font-size="19" font-weight="700" fill="#17213D">The app</text>
+<text x="676" y="355" font-size="16" fill="#4A5675">The whole game is inside</text>
+<text x="676" y="378" font-size="16" fill="#4A5675">No visitor count</text>
+<text x="676" y="401" font-size="16" fill="#4A5675">Not in the App Store yet</text>
+<rect x="38" y="572" width="264" height="190" rx="6" fill="#FFFFFF" stroke="#6B7896" stroke-width="1.5"/>
+<text x="56" y="603" font-size="19" font-weight="700" fill="#17213D">A visitor’s browser</text>
+<text x="56" y="629" font-size="16" fill="#4A5675">The game runs here</text>
+<text x="56" y="652" font-size="16" fill="#4A5675">Progress stays here:</text>
+<text x="56" y="675" font-size="16" fill="#4A5675">it is never sent</text>
+<text x="56" y="698" font-size="16" fill="#4A5675">Remembers only that it</text>
+<text x="56" y="721" font-size="16" fill="#4A5675">was counted</text>
+<rect x="338" y="572" width="264" height="190" rx="6" fill="#FFFFFF" stroke="#6B7896" stroke-width="1.5"/>
+<text x="356" y="603" font-size="19" font-weight="700" fill="#17213D">Google’s log</text>
+<text x="356" y="629" font-size="16" fill="#4A5675">One line for each new</text>
+<text x="356" y="652" font-size="16" fill="#4A5675">browser: that random</text>
+<text x="356" y="675" font-size="16" fill="#4A5675">number and the time.</text>
+<text x="356" y="698" font-size="16" fill="#4A5675">Google also records every</text>
+<text x="356" y="721" font-size="16" fill="#4A5675">request, with its address</text>
+<line x1="80" y1="430" x2="80" y2="570" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="94" y="494" font-size="16" fill="#4A5675" text-anchor="start">Game</text>
+<text x="94" y="515" font-size="16" fill="#4A5675" text-anchor="start">files</text>
+<line x1="170" y1="572" x2="170" y2="432" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="184" y="484" font-size="16" fill="#4A5675" text-anchor="start">First visit only:</text>
+<text x="184" y="505" font-size="16" fill="#4A5675" text-anchor="start">a random</text>
+<text x="184" y="526" font-size="16" fill="#4A5675" text-anchor="start">number</text>
+<line x1="470" y1="430" x2="470" y2="570" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="484" y="505" font-size="16" fill="#4A5675" text-anchor="start">The number</text>
+<rect x="658" y="488" width="264" height="120" rx="6" fill="#FFFFFF" stroke="#6B7896" stroke-width="1.5"/>
+<text x="676" y="519" font-size="19" font-weight="700" fill="#17213D">An iPhone</text>
+<text x="676" y="545" font-size="16" fill="#4A5675">Works without the internet</text>
+<text x="676" y="568" font-size="16" fill="#4A5675">Progress stays on it</text>
+<line x1="790" y1="430" x2="790" y2="486" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="658" y="664" width="264" height="98" rx="6" fill="#FFF0C2" stroke="#6B7896" stroke-width="1.5"/>
+<text x="676" y="695" font-size="19" font-weight="700" fill="#17213D">GitHub Pages</text>
+<text x="676" y="721" font-size="16" fill="#17213D">Privacy and support</text>
+<line x1="790" y1="608" x2="790" y2="662" stroke="#17213D" stroke-width="2.5" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<text x="804" y="641" font-size="16" fill="#4A5675" text-anchor="start">A link</text></svg>

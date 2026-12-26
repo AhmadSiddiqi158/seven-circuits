@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masjid al-Haram: model check</title>
+    <link rel="icon" href="data:," />
+    <style>
+      body { margin: 0; overflow: hidden; font: 13px system-ui, sans-serif; }
+      canvas { display: block; }
+      #panel { position: fixed; left: 8px; top: 8px; display: flex; flex-wrap: wrap; gap: 4px; max-width: calc(100vw - 16px); }
+      #panel button { font: inherit; padding: 6px 9px; border: 1px solid #6b7896; border-radius: 6px; background: #fff; color: #17213d; }
+      #panel button[aria-pressed='true'] { background: #a3173a; color: #fff; }
+      #stats { position: fixed; left: 8px; bottom: 8px; padding: 5px 8px; background: #fff; color: #17213d; border-radius: 6px; }
+      body.bare #panel, body.bare #stats { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="panel"></div>
+    <div id="stats"></div>
+    <script type="module" src="/src/dev/haram-demo.ts"></script>
+  </body>
+</html>

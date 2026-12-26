@@ -1,0 +1,61 @@
+.game-surface {
+  display: block;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* In pixels, because a thumb does not grow with the text, and its reach in touch.ts is in pixels too.
+   --px is one of them: the iPhone app enlarges the whole page with the text, and says by how much.
+   touch.ts puts the middle of the stick where the thumb lands. */
+.touch-stick {
+  --px: calc(1px / var(--text-zoom, 1));
+  position: absolute;
+  left: calc(100% - var(--safe-right) - calc(64 * var(--px)));
+  top: calc(100% - var(--safe-bottom) - calc(88 * var(--px)));
+  box-sizing: border-box;
+  width: calc(88 * var(--px));
+  height: calc(88 * var(--px));
+  translate: -50% -50%;
+  border: 2px solid rgb(255 255 255 / 0.85);
+  border-radius: 50%;
+  background: rgb(23 33 61 / 0.25);
+  box-shadow: 0 0 0 1.5px rgb(23 33 61 / 0.4);
+  opacity: 0.45;
+  pointer-events: none;
+  display: none;
+}
+.stick-left .touch-stick { left: calc(var(--safe-left) + calc(64 * var(--px))); }
+
+.touch-stick-knob {
+  position: absolute;
+  inset: 0;
+  width: calc(36 * var(--px));
+  height: calc(36 * var(--px));
+  margin: auto;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.92);
+  box-shadow: 0 1px 6px rgb(23 33 61 / 0.45);
+}
+
+.touch-stick.is-active {
+  display: block;
+  width: calc(112 * var(--px));
+  height: calc(112 * var(--px));
+  opacity: 0.95;
+}
+.is-active .touch-stick-knob { width: calc(48 * var(--px)); height: calc(48 * var(--px)); }
+
+/* Sideways the stick rests a little lower. */
+@media (max-height: 30rem) {
+  .touch-stick { top: calc(100% - var(--safe-bottom) - calc(80 * var(--px))); }
+}
+
+/* A faint stick at rest shows where the thumb goes, on screens used by touch. */
+@media (pointer: coarse) {
+  .touch-stick { display: block; }
+}
+
+.is-film .touch-stick { display: none; }

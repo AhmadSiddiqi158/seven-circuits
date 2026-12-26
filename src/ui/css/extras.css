@@ -1,0 +1,62 @@
+/* People to meet, places to look closer at, practice, and the travel book. */
+.card-body { display: grid; gap: .75rem; }
+.card h3 { font-size: 1.125rem; line-height: 1.5rem; }
+.speech strong { font-family: var(--font-title); }
+.sight-name { display: flex; align-items: center; gap: .625rem; }
+.sight-name .icon, .page .icon { color: var(--guide); }
+.right-answer { display: flex; gap: .625rem; padding: .625rem .875rem !important; border-radius: .625rem; background: var(--page); font-weight: 600; }
+.right-answer .icon { margin-top: .125rem; color: var(--done); }
+:is(.right-answer, .ask-hint)[tabindex="-1"]:focus { outline: none; }
+@media (min-width: 56rem) and (min-height: 30.01rem) {
+  .card { --pad: 1.5rem; inset: 0 1.25rem 0 auto; width: 27rem; height: fit-content; max-height: calc(100dvh - 2.5rem); margin-block: auto; border-radius: 1rem; }
+  .card .modal-scroll { padding-top: 1.5rem; }
+}
+
+/* Practice */
+.practice-page { display: grid; gap: 1rem; width: min(100%, 36rem); margin: 0 auto; padding: 0 var(--edge-r) 2rem var(--edge-l); scroll-margin-top: 5rem; }
+.practice-body { display: grid; gap: .75rem; }
+.practice-body h3 { font: 700 1.125rem/1.5rem var(--font-title); }
+.practice-words { --pad: 1rem; display: grid; gap: .5rem; padding: .75rem var(--pad); border-radius: .75rem; background: var(--surface); }
+.practice-words .arabic { padding: 0; background: none; }
+.line { font: 400 var(--arabic-long)/1.85 var(--font-arabic); text-align: center; }
+.growing .phrase:last-child:not(:first-child) { animation: placed .25s; }
+@keyframes placed { from { opacity: 0; translate: 0 1rem; } }
+.growing .phrase { display: inline; }
+.pick { position: relative; min-height: 4rem; font-weight: 500; text-wrap: pretty; }
+.pick-note { color: var(--ink); font-weight: 600; font-size: 1rem; }
+.pick:has(.phrase, .pick-note) { flex-direction: column; gap: 0; }
+.pick .phrase { font: 400 var(--arabic-long)/1.75 var(--font-arabic); }
+.pick .say { font-weight: 400; }
+.pick[aria-disabled] { border-style: dashed; border-color: var(--rule); background: none; color: var(--ink-soft); cursor: default; }
+.later-note { position: absolute; inset: 0; display: grid; place-items: center; border-radius: inherit; background: var(--hint); color: var(--ink); font-weight: 600; }
+
+/* The travel book */
+.book-body { display: grid; gap: 1rem; width: min(100%, 70rem); margin: 0 auto; padding: .25rem var(--edge-r) 2.5rem var(--edge-l); }
+.book-body.empty { max-width: 32rem; margin-top: 12vh; }
+.pages { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; list-style: none; }
+.page { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: .625rem; padding: 1rem; border-radius: .75rem; background: var(--surface); scroll-margin-top: .5rem; }
+.page h3 { margin-top: .25rem; font: 700 1.0625rem/1.5rem var(--font-title); }
+.page-picture { height: 9rem; margin: -1rem -1rem 0; overflow: hidden; border-radius: .75rem .75rem 0 0; }
+.page-picture svg { display: block; width: 100%; height: 100%; }
+.unfilled { border: 1.5px dashed var(--line); background: none; }
+.book-turn { display: none; gap: .5rem; }
+.book-turn :disabled { border-color: var(--rule); color: var(--ink-soft); cursor: default; }
+@media (max-width: 16rem) { .page { padding: .5rem; } .page-picture { margin: -.5rem -.5rem 0; } .page .dua-list { grid-template-columns: minmax(0, 1fr); } .page .btn-row { padding-inline: .375rem; } .page .btn-row span { min-width: 0; overflow-wrap: anywhere; } }
+@media (min-width: 60rem) and (min-height: 30.01rem) {
+  .book-turn { display: flex; }
+  .book .bar { padding: 1rem 1.25rem .5rem; }
+  .pages { grid-template-columns: 1fr 1fr; gap: 0; min-height: 34rem; }
+  .page { padding: 1.5rem 2rem 2rem; animation: turned .25s; }
+  .page:nth-child(odd) { border-start-end-radius: 0; border-end-end-radius: 0; box-shadow: inset -1px 0 var(--rule), inset -1.5rem 0 1.5rem -1.5rem rgb(14 23 48 / .18); }
+  .page:nth-child(even) { border-start-start-radius: 0; border-end-start-radius: 0; box-shadow: inset 1.5rem 0 1.5rem -1.5rem rgb(14 23 48 / .18); }
+  .page-picture { height: 12rem; margin: -1.5rem -2rem .25rem; border-radius: 0; }
+  @keyframes turned { from { opacity: 0; translate: .75rem 0; } }
+}
+
+/* On "You have learned": the picture goes into the book, once. */
+.tuck { position: absolute; inset: 0; pointer-events: none; }
+.learned .split-picture { position: relative; }
+.learned .tuck > .icon { position: absolute; width: 1.5rem; height: 1.5rem; right: .75rem; bottom: .75rem; box-sizing: content-box; padding: .5rem; border-radius: 50%; background: var(--surface); color: var(--guide); }
+.tuck > .copy { position: absolute; inset: 0; visibility: hidden; transform-origin: calc(100% - 2rem) calc(100% - 2rem); animation: tuck .4s .35s ease-in; }
+@keyframes tuck { from { visibility: visible; scale: 1; } to { visibility: visible; scale: .04; } }
+.learned .stack .btn-text { justify-self: start; }

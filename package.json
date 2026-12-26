@@ -1,0 +1,33 @@
+{
+  "name": "seven-circuits",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "HOST=127.0.0.1 PORT=5181 CLOSES_AT=2100-01-01 node server/main.mjs",
+    "typecheck": "tsc --noEmit",
+    "content": "node scripts/build-content.mjs",
+    "test": "node --test 'test/**/*.test.*'",
+    "check:build": "npm run build && node scripts/check-build.mjs",
+    "app": "tsc --noEmit && vite build --mode app --outDir dist-app && node scripts/check-build.mjs dist-app && CAP_TELEMETRY_DISABLED=1 cap sync ios",
+    "app:store": "node scripts/check-pages.mjs && STORE=1 npm run app",
+    "app:pages": "node scripts/app-pages.mjs",
+    "app:art": "node scripts/app-art.mjs",
+    "visitors": "node scripts/visitors.mjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "9.2.1",
+    "@capacitor/ios": "9.2.1",
+    "@capacitor/preferences": "9.0.3",
+    "@fontsource/scheherazade-new": "5.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1",
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}

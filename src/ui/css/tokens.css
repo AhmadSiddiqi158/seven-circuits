@@ -1,0 +1,75 @@
+/* Colours and type. */
+:root {
+  color-scheme: light dark;
+  --page: #EAF1F4;
+  --surface: #FFFFFF;
+  --ink: #17213D;
+  --ink-soft: #4A5675;
+  --action: #A3173A;
+  --on-action: #FFFFFF;
+  --action-press: #85112E;
+  --link: #A3173A;
+  --done: #1E6B52;
+  --on-done: #FFFFFF;
+  --line: #6B7896;
+  --rule: #C8D2DC;
+  --hint: #FFF0C2;
+  --guide: #1E6B52;
+  --veil: rgb(14 23 48 / .45);
+
+  --font-title: Optima, Candara, "Noto Sans", system-ui, sans-serif;
+  --font-body: system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-arabic: "Scheherazade New", "Noto Naskh Arabic", "Geeza Pro", serif;
+  --arabic-scale: 1;
+  --arabic: calc(2.375rem * var(--arabic-scale));
+  --arabic-long: calc(2.125rem * var(--arabic-scale));
+
+  /* The notch and the home bar. They stay the same size when the iPhone app enlarges the page with the text. */
+  --safe-top: calc(env(safe-area-inset-top, 0px) / var(--text-zoom, 1));
+  --safe-right: calc(env(safe-area-inset-right, 0px) / var(--text-zoom, 1));
+  --safe-bottom: calc(env(safe-area-inset-bottom, 0px) / var(--text-zoom, 1));
+  --safe-left: calc(env(safe-area-inset-left, 0px) / var(--text-zoom, 1));
+
+  --gap: 1rem;
+  --edge-l: max(1rem, var(--safe-left));
+  --edge-r: max(1rem, var(--safe-right));
+  --edge-t: max(.5rem, var(--safe-top));
+  --edge-b: max(.75rem, var(--safe-bottom));
+
+  /* The opening picture, at dawn. */
+  --sc-sky1: #BFE0EE; --sc-sky2: #D3E8EC; --sc-sky3: #EBE9DE; --sc-sky4: #F8DFC0;
+  --sc-sun: #FFF3D0; --sc-sun2: #FBE7C4; --sc-hill1: #B0909A; --sc-hill2: #CDB3B4;
+  --sc-stone: #E3E7EA; --sc-stone-far: #D5D8DE; --sc-arch: #A9A3B4; --sc-gate: #FBE7C4;
+  --sc-ground1: #E2CFAE; --sc-ground2: #EBDCC0; --sc-ground3: #CBB899; --sc-shadow: #A88F6E;
+}
+@media (min-width: 56rem) {
+  :root { --arabic: calc(2.75rem * var(--arabic-scale)); --arabic-long: var(--arabic); }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0E1730;
+    --surface: #1B2747;
+    --ink: #F1F5FA;
+    --ink-soft: #B7C3DA;
+    --action: #F0B429;
+    --on-action: #17213D;
+    --action-press: #D89C18;
+    --link: #FFB3C1;
+    --done: #7FD6B0;
+    --on-done: #17213D;
+    --line: #7F90B8;
+    --rule: #36456F;
+    --hint: #3A3420;
+    --guide: #F0B429;
+    --veil: rgb(5 9 22 / .6);
+    /* The same dawn, an hour earlier. */
+    --sc-sky1: #0E1730; --sc-sky2: #1A2750; --sc-sky3: #3A3B6B; --sc-sky4: #7D5677;
+    --sc-sun: #F2B98A; --sc-sun2: #B9747A; --sc-hill1: #262C52; --sc-hill2: #3B3A63;
+    --sc-stone: #77799F; --sc-stone-far: #5F6390; --sc-arch: #F2C98A; --sc-gate: #F7D9A0;
+    --sc-ground1: #4B4A6B; --sc-ground2: #575478; --sc-ground3: #3A3B5C; --sc-shadow: #2A2B49;
+  }
+}
+@media (max-width: 16rem) {
+  :root { --edge-l: max(.375rem, var(--safe-left)); --edge-r: max(.375rem, var(--safe-right)); --edge-t: max(.25rem, var(--safe-top)); --edge-b: max(.375rem, var(--safe-bottom)); }
+}
+.arabic-large { --arabic-scale: 1.25; }

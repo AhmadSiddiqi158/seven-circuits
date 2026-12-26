@@ -1,0 +1,104 @@
+/* Shared parts: text, buttons, Arabic, the woven band. */
+body { margin: 0; }
+.screen, .modal, .hud {
+  box-sizing: border-box;
+  color: var(--ink);
+  font: 400 1.125rem/1.75rem var(--font-body);
+  overflow-wrap: break-word;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+:is(.screen, .modal, .hud) :is(*, ::before, ::after) { box-sizing: border-box; }
+:is(.screen, .modal, .hud) :is(h1, h2, h3, p, ul, ol, dl, dd, figure, fieldset) { margin: 0; padding: 0; border: 0; min-width: 0; }
+:is(.screen, .modal, .hud) [hidden], .hud[hidden], .screen[hidden] { display: none !important; }
+
+.screen { pointer-events: auto; position: fixed; inset: 0; z-index: 20; overflow: hidden auto; background: var(--page); overscroll-behavior: contain; }
+.screen h1, .modal h2, .screen h2, .modal h3 { font-family: var(--font-title); font-weight: 700; text-wrap: balance; }
+.screen h1 { font-size: 1.75rem; line-height: 2.125rem; }
+.modal h2 { font-size: 1.25rem; line-height: 1.625rem; }
+.screen h2, .modal h3 { font-size: 1.25rem; line-height: 1.625rem; }
+:is(h1, h2)[tabindex="-1"]:focus { outline: none; }
+
+.soft { color: var(--ink-soft); }
+.small { font-size: 1rem; line-height: 1.5rem; }
+.lead { font-size: 1.375rem; line-height: 1.9375rem; text-wrap: pretty; }
+.salam { font-family: "Scheherazade New", var(--font-body); font-size: 1.15em; line-height: 1; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.icon { flex: none; width: 1.5rem; height: 1.5rem; }
+.notice { padding: .75rem 1rem !important; border-radius: .5rem; background: var(--hint); color: var(--ink); }
+
+/* Buttons */
+.btn {
+  display: flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 3.25rem; padding: .625rem 1.125rem; border: 1.5px solid var(--line); border-radius: .625rem;
+  background: var(--surface); color: var(--ink); font: 600 1.125rem/1.5rem var(--font-body); text-align: center; cursor: pointer;
+}
+/* Only with a mouse: a touch screen would leave the last thing touched looking chosen. */
+@media (hover: hover) { .btn:hover { border-color: var(--ink); } }
+.btn:active { background: var(--page); }
+.btn-main { border-color: var(--action); background: var(--action); color: var(--on-action); }
+.btn-main:active { border-color: var(--action-press); background: var(--action-press); }
+@media (hover: hover) { .btn-main:hover { border-color: var(--action-press); background: var(--action-press); } }
+.btn-small { min-height: 2.75rem; padding: .375rem .75rem; font-size: 1rem; line-height: 1.25rem; }
+.btn-row { width: 100%; justify-content: flex-start; min-height: 3rem; font-weight: 500; text-align: start; }
+.btn-row .icon { color: var(--link); }
+.btn-link, .btn-text {
+  border-color: transparent; background: none; color: var(--link); text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1.5px;
+}
+.btn-text { min-height: 2.75rem; padding: 0 .5rem; border: 0; border-radius: .375rem; font: 600 1.0625rem/1.5rem var(--font-body); cursor: pointer; }
+.btn-link .icon { width: 1.25rem; height: 1.25rem; }
+[aria-expanded="true"] .icon { rotate: 180deg; }
+
+/* Phones: thinner edges. */
+@media (max-width: 43.99rem), (max-height: 30rem) { .btn { border-width: 1px; } }
+
+:is(.screen, .modal, .hud) :is(button, summary, input, [tabindex="0"]):focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+/* Arabic is never bold, spaced, justified, moved or cut off. */
+.arabic { display: grid; gap: .25rem; margin-inline: calc(-1 * var(--pad, 0px)) !important; padding: .5rem var(--pad, 1rem) 1rem; background: var(--page); }
+.arabic p {
+  padding-block: .1em; font: 400 var(--arabic)/1.9 var(--font-arabic); letter-spacing: 0; text-align: center; text-wrap: balance; overflow: visible;
+}
+.arabic.long p { font-size: var(--arabic-long); line-height: 1.85; }
+.say { color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.625rem; }
+
+/* The woven band. The pattern is a drawing in weave.svg. */
+/* The band is one long cloth. The part still to weave shows its pattern faintly, like a plan on the loom. */
+.band { display: flex; width: 100%; height: 1.125rem; padding: 0; border: 1px solid var(--line); border-radius: .1875rem; background: var(--page); overflow: hidden; }
+.band span { position: relative; flex: 1; min-width: 0; }
+.band span + span { border-inline-start: 1px solid var(--line); }
+.band .woven + .woven { border-color: var(--surface); }
+.band span::before { content: ""; position: absolute; inset: 0; background: var(--rule); mask: url("./weave-plan.svg") 50% 0 / auto 100% repeat-x; }
+.band .woven::after { content: ""; position: absolute; inset: 0; background: url("./weave.svg") 50% 0 / auto 100% repeat-x; }
+.band .new::after { animation: weave .7s cubic-bezier(.3, 0, .2, 1); }
+@keyframes weave { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+.counted { display: grid; gap: .375rem; }
+
+/* More detail */
+.more { border-block: 1px solid var(--rule); }
+.more summary { display: flex; align-items: center; justify-content: space-between; min-height: 3rem; color: var(--link); font-weight: 600; cursor: pointer; list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary span { text-decoration: underline; text-underline-offset: .2em; }
+details[open] > summary .icon { rotate: 180deg; }
+.more[open] { padding-bottom: 1rem; }
+.more > * + * { margin-top: .75rem !important; }
+.details-body { display: grid; gap: 1rem; }
+.details-body dl { display: grid; gap: .75rem; }
+.details-body dt { font-weight: 700; font-size: 1rem; line-height: 1.5rem; }
+.details-body dd { font-size: 1.0625rem; line-height: 1.625rem; }
+.dua-list { display: grid; gap: .5rem; list-style: none; }
+
+/* Motion: still when the player or the device asks for it. */
+.motion-reduced :is(.screen, .modal, .hud, .modal::backdrop), .motion-reduced :is(.screen, .modal, .hud) :is(*, ::before, ::after) { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+@media (prefers-reduced-motion: reduce) {
+  html:not(.motion-full) :is(.screen, .modal, .hud), html:not(.motion-full) :is(.screen, .modal, .hud) :is(*, ::before, ::after) { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Very large text on a phone (200% on 360 px): corner buttons show only their icon, and space goes to the words. */
+@media (max-width: 16rem) {
+  .btn { padding: .375rem .625rem; }
+  .btn-label { display: none; }
+  .screen h1 { font-size: 1.375rem; line-height: 1.625rem; }
+  .modal h2, .screen h2, .modal h3 { font-size: 1.125rem; line-height: 1.4375rem; }
+  .lead { font-size: 1.1875rem; line-height: 1.6875rem; }
+}

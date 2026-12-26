@@ -1,0 +1,1133 @@
+{
+  "duas": {
+    "D01": {
+      "id": "D01",
+      "title": "Entering ihram for Umrah",
+      "status": "verified",
+      "statusNote": "Verified (shortened from the source).",
+      "arabic": [
+        "لَبَّيْكَ عُمْرَةً"
+      ],
+      "say": "Labbayka ʿumrah",
+      "meaning": "Here I am, for Umrah.",
+      "source": "Sahih Muslim 1232 and 1251. The Prophet ﷺ said \"Labbayka ʿumratan wa ḥajjan\" when he entered ihram for both. This is the Umrah half of that sentence.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": "The intention itself is in the heart. These words announce it."
+    },
+    "D02": {
+      "id": "D02",
+      "title": "Entering ihram for Hajj",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ بِالْحَجِّ"
+      ],
+      "say": "Labbayka-llāhumma labbayka bil-ḥajj",
+      "meaning": "Here I am, O Allah, here I am, for Hajj.",
+      "source": "Sahih al-Bukhari 1570 (the companions' words on arriving with the Prophet ﷺ).",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D03": {
+      "id": "D03",
+      "title": "The talbiyah",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ"
+      ],
+      "say": "Labbayka-llāhumma labbayk, labbayka lā sharīka laka labbayk, inna-l-ḥamda wa-n-niʿmata laka wa-l-mulk, lā sharīka lak",
+      "meaning": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise, all blessings and all power are Yours. You have no partner.",
+      "source": "Sahih al-Bukhari 1549; Sahih Muslim 1184.",
+      "how": null,
+      "film": null,
+      "stops": "in Hajj, most schools stop at the stoning of Jamrat al-Aqabah on the 10th (Sahih Muslim 1281, 1282); the Malikis stop after midday on the 9th (KE). In Umrah, most schools stop when tawaf starts; see Part 4.",
+      "note": null
+    },
+    "D04": {
+      "id": "D04",
+      "title": "Optional condition, for someone who fears being stopped (schools differ)",
+      "status": "verified",
+      "statusNote": "Verified. Show it only under \"More detail\".",
+      "arabic": [
+        "اللَّهُمَّ مَحِلِّي حَيْثُ حَبَسْتَنِي"
+      ],
+      "say": "Allāhumma maḥillī ḥaythu ḥabastanī",
+      "meaning": "O Allah, I will leave ihram wherever You hold me back.",
+      "source": "Sahih al-Bukhari 5089; Sahih Muslim 1207 (said to Duba'ah, who was ill).",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": "The Shafi'is and Hanbalis accept this condition. The Hanafis and Malikis do not, so do not rely on it without asking a scholar (KE)."
+    },
+    "D05": {
+      "id": "D05",
+      "title": "Entering the mosque",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ"
+      ],
+      "say": "Allāhumma-ftaḥ lī abwāba raḥmatik",
+      "meaning": "O Allah, open the doors of Your mercy for me.",
+      "source": "Sahih Muslim 713. It is for entering any mosque, not only this one.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D06": {
+      "id": "D06",
+      "title": "Leaving the mosque",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ"
+      ],
+      "say": "Allāhumma innī as'aluka min faḍlik",
+      "meaning": "O Allah, I ask You for some of Your bounty.",
+      "source": "Sahih Muslim 713.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D07": {
+      "id": "D07",
+      "title": "At the Black Stone, each time you reach it",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "اللَّهُ أَكْبَرُ"
+      ],
+      "say": "Allāhu akbar",
+      "meaning": "Allah is the greatest.",
+      "source": "Sahih al-Bukhari 1613: each time the Prophet ﷺ came to the corner he pointed to it and said the takbir.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": "Many guides add \"Bismillah\" before it at the start of tawaf. That is reported from the companion Ibn Umar, and Ibn Hajar graded the report sahih (islamqa.info 130687)."
+    },
+    "D08": {
+      "id": "D08",
+      "title": "Between the Yemeni Corner and the Black Stone",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ"
+      ],
+      "say": "Rabbanā ātinā fi-d-dunyā ḥasanah, wa fi-l-ākhirati ḥasanah, wa qinā ʿadhāba-n-nār",
+      "meaning": "Our Lord, give us good in this world and good in the next, and protect us from the punishment of the Fire.",
+      "source": "The words are Quran 2:201. Sunan Abi Dawud 1892 reports the Prophet ﷺ saying them between the two corners (graded hasan by al-Albani and Zubair Ali Zai).",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D09": {
+      "id": "D09",
+      "title": "Walking to Maqam Ibrahim after tawaf",
+      "status": "verified",
+      "statusNote": "Verified. This is a verse of the Quran, not a dua.",
+      "arabic": [
+        "وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى ۖ"
+      ],
+      "say": "Wa-ttakhidhū min maqāmi Ibrāhīma muṣallā",
+      "meaning": "Take the place where Ibrahim stood as a place of prayer.",
+      "source": "Quran 2:125, recited here by the Prophet ﷺ: Sahih Muslim 1218.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D10": {
+      "id": "D10",
+      "title": "Approaching Safa, the first time only",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ ۖ",
+        "أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ"
+      ],
+      "say": "Inna-ṣ-ṣafā wa-l-marwata min shaʿā'iri-llāh. Abda'u bimā bada'a-llāhu bih",
+      "meaning": "Safa and Marwah are among the signs of Allah. I begin with what Allah began with.",
+      "source": "Quran 2:158 and Sahih Muslim 1218.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D11": {
+      "id": "D11",
+      "title": "Standing on Safa and on Marwah, facing the Kaaba",
+      "status": "verified",
+      "statusNote": "Verified. The open hadith collection has a typing slip in one vowel mark (kalli for kulli); it is corrected here from Sunan Abi Dawud 1905.",
+      "arabic": [
+        "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ"
+      ],
+      "say": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulk, wa lahu-l-ḥamd, wa huwa ʿalā kulli shay'in qadīr, lā ilāha illa-llāhu waḥdah, anjaza waʿdah, wa naṣara ʿabdah, wa hazama-l-aḥzāba waḥdah",
+      "meaning": "There is no god but Allah alone, with no partner. All power is His, and all praise is His, and He is able to do all things. There is no god but Allah alone. He kept His promise, helped His servant, and alone defeated the enemy groups.",
+      "source": "Sahih Muslim 1218.",
+      "how": "Raise your hands, as the Prophet ﷺ did on Safa (Sahih Muslim 1780). Say the takbir first. Say these words three times, making your own dua in between.",
+      "film": {
+        "phrases": 4,
+        "sentences": 2
+      },
+      "stops": null,
+      "note": null
+    },
+    "D12": {
+      "id": "D12",
+      "title": "During sa'i",
+      "status": "companion",
+      "statusNote": "Verified, companion. Optional: any dua may be made in sa'i.",
+      "arabic": [
+        "رَبِّ اغْفِرْ وَارْحَمْ، إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ"
+      ],
+      "say": "Rabbi-ghfir wa-rḥam, innaka anta-l-aʿazzu-l-akram",
+      "meaning": "My Lord, forgive and have mercy. You are the most mighty, the most generous.",
+      "source": "The companion Ibn Mas'ud said this in the valley: Musannaf Ibn Abi Shaybah 16281, graded sahih by its editor al-Shathri. The vowel marks are as printed in \"The Authentic Prayers for Pilgrims and Umrah Performers\", in its chapter on sa'i, which also calls the report sound. The version that gives it as the Prophet's own words has a weak chain (hadithanswers.com).",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D13": {
+      "id": "D13",
+      "title": "The best words for the Day of Arafah",
+      "status": "verified",
+      "statusNote": "Verified, with the difference shown under \"More detail\". There is no fixed dua for Arafah beyond this. The pilgrim makes their own, for as long as they can.",
+      "arabic": [
+        "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ"
+      ],
+      "say": "Lā ilāha illa-llāhu waḥdahu lā sharīka lah, lahu-l-mulk, wa lahu-l-ḥamd, wa huwa ʿalā kulli shay'in qadīr",
+      "meaning": "There is no god but Allah alone, with no partner. All power is His, and all praise is His, and He is able to do all things.",
+      "source": "Jami' at-Tirmidhi 3585. Graders differ: Ahmad Shakir and al-Albani say hasan; Zubair Ali Zai says weak; at-Tirmidhi notes a weak narrator. The words themselves are sound, as they are part of the dhikr said on Safa and Marwah.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D14": {
+      "id": "D14",
+      "title": "With each pebble",
+      "status": "verified",
+      "statusNote": "Verified.",
+      "arabic": [
+        "اللَّهُ أَكْبَرُ"
+      ],
+      "say": "Allāhu akbar",
+      "meaning": "Allah is the greatest.",
+      "source": "Sahih al-Bukhari 1750, 1751; Sahih Muslim 1218, 1296.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D15": {
+      "id": "D15",
+      "title": "At the sacrifice",
+      "status": "verified",
+      "statusNote": "Verified. The person who slaughters says it. Most pilgrims today appoint someone else.",
+      "arabic": [
+        "بِسْمِ اللَّهِ، وَاللَّهُ أَكْبَرُ"
+      ],
+      "say": "Bismi-llāh, wa-llāhu akbar",
+      "meaning": "In the name of Allah, and Allah is the greatest.",
+      "source": "Sahih al-Bukhari 5565 and Sahih Muslim 1966 report that the Prophet ﷺ said Allah's name and the takbir when he sacrificed at Eid. The exact sentence is in Sunan Abi Dawud 2810 (al-Albani sahih, Zubair Ali Zai weak).",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D16": {
+      "id": "D16",
+      "title": "Takbir of the days of Tashriq",
+      "status": "companion",
+      "statusNote": "Verified, companion. Read in later books, not in the Musannaf itself. Wording and timing differ between schools.",
+      "arabic": [
+        "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ"
+      ],
+      "say": "Allāhu akbar, Allāhu akbar, lā ilāha illa-llāh, wa-llāhu akbar, Allāhu akbar, wa li-llāhi-l-ḥamd",
+      "meaning": "Allah is the greatest, Allah is the greatest, there is no god but Allah, and Allah is the greatest, Allah is the greatest, and all praise is Allah's.",
+      "source": "Reported from the companion Ibn Mas'ud: Musannaf Ibn Abi Shaybah 5696 to 5699, as cited by hadithanswers.com. \"Fadl ar-Rahim al-Wadud\" (12/272), a study of the sources of Sunan Abi Dawud, lists it first among the soundest wordings reported, and says that no wording is fixed. The vowel marks are as printed in al-Sarakhsi's \"al-Mabsut\", in its chapter on this takbir, which gives the words as those of Ali and Ibn Mas'ud. Remembering Allah on these days is commanded in Quran 2:203.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    },
+    "D17": {
+      "id": "D17",
+      "title": "On the way home",
+      "status": "verified",
+      "statusNote": "Verified. A good ending for both journeys.",
+      "arabic": [
+        "آيِبُونَ، تَائِبُونَ، عَابِدُونَ، سَاجِدُونَ، لِرَبِّنَا حَامِدُونَ"
+      ],
+      "say": "Āyibūn, tā'ibūn, ʿābidūn, sājidūn, li-rabbinā ḥāmidūn",
+      "meaning": "We return, we repent, we worship, we bow down, and we praise our Lord.",
+      "source": "Sahih al-Bukhari 1797, said when returning from Hajj or Umrah. This is the middle of a longer dhikr.",
+      "how": null,
+      "film": null,
+      "stops": null,
+      "note": null
+    }
+  },
+  "steps": {
+    "U1": {
+      "id": "U1",
+      "title": "Enter ihram",
+      "place": "The miqat, a boundary point outside Makkah",
+      "do": "Wash and put on your ihram clothes. Intend Umrah in your heart and say the words. Then begin the talbiyah.",
+      "child": "We get ready and tell Allah we are coming.",
+      "duas": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "steps": [],
+      "none": null,
+      "count": null,
+      "way": "The Prophet ﷺ set the miqat points (Sahih al-Bukhari 1524). He told Asma bint Umays, who had just given birth, to wash and enter ihram (Sahih Muslim 1218).",
+      "level": "The intention is essential in all four schools. Entering ihram by the miqat is obligatory in all four.",
+      "women": "Ordinary modest clothes in any colour, with no niqab and no gloves (Sahih al-Bukhari 1838). The Hanafis allow gloves (KE). The talbiyah is said quietly (MIH). A woman on her period can enter ihram.",
+      "men": "Two plain unstitched cloths (MIH), with nothing on the head and no fitted clothes. Sandals that leave the ankles uncovered, not shoes or socks (Sahih al-Bukhari 1542; KE). For the Hanafis the middle of the foot stays uncovered too (KE).",
+      "schools": "The talbiyah is part of ihram for the Hanafis, obligatory for the Malikis, and recommended for the Shafi'is and Hanbalis (KE). Most do not accept a marriage contract made in ihram; Abu Hanifa allowed the contract itself (en.tohed.com, on Sunan an-Nasa'i 2844).",
+      "story": null,
+      "choice": null,
+      "note": "While in ihram, everyone avoids perfume, cutting hair or nails, hunting and marital relations (MIH, DAI), and making a marriage contract (MIH; Sahih Muslim 1409). There is no arguing in Hajj (Quran 2:197)."
+    },
+    "U2": {
+      "id": "U2",
+      "title": "Enter the Sacred Mosque",
+      "place": "Masjid al-Haram, Makkah",
+      "do": "Step in calmly and say the dua for entering a mosque. Look for the Kaaba. Walk towards the corner with the Black Stone.",
+      "child": "This is the Kaaba. Muslims everywhere face it when they pray.",
+      "duas": [
+        "D05"
+      ],
+      "steps": [],
+      "none": "First sight of the Kaaba",
+      "count": null,
+      "way": "The dua is for entering any mosque (Sahih Muslim 713).",
+      "level": "Recommended.",
+      "women": null,
+      "men": null,
+      "schools": null,
+      "story": "Ibrahim and his son Ismail raised the foundations of the House (Quran 2:127).",
+      "choice": null,
+      "note": null
+    },
+    "U3": {
+      "id": "U3",
+      "title": "Tawaf",
+      "place": "Around the Kaaba",
+      "do": "Start level with the Black Stone, with the Kaaba on your left. Walk around it seven times. Say the takbir each time you reach the Black Stone.",
+      "child": "We walk around the Kaaba seven times, remembering Allah.",
+      "duas": [
+        "D07",
+        "D08"
+      ],
+      "steps": [],
+      "none": "Each separate circuit of tawaf",
+      "count": "7 circuits",
+      "way": "The Prophet ﷺ went around seven times, briskly for the first three and walking for the last four (Sahih Muslim 1218; Sahih al-Bukhari 1617). He pointed to the corner and said the takbir each time (Sahih al-Bukhari 1613).",
+      "level": "Essential in all four schools.",
+      "women": "Women walk at a normal pace throughout (DAI). A woman on her period waits until it ends before tawaf (Sahih al-Bukhari 1650).",
+      "men": "In this tawaf most schools have men bare the right shoulder (Sunan Abi Dawud 1884; KE). Men walk briskly for the first three circuits. The shoulder is covered again before the prayer that follows (IQA 31819).",
+      "schools": "The Hanafis count four circuits as essential and the other three as obligatory. Being in wudu is obligatory for the Hanafis and a condition for the other schools (KE, islamweb.net).",
+      "story": "The brisk walk began when people in Makkah said the Muslims were weak from fever, and the Prophet ﷺ told his companions to walk with energy (Sahih al-Bukhari 1602).",
+      "choice": null,
+      "note": "Walk outside the low curved wall. Part of the Hijr, the space inside it, belongs to the House: about six cubits (Sahih Muslim 1333). If it is crowded, point to the Black Stone and do not push. Umar said he knew it was only a stone, and kissed it because he saw the Prophet ﷺ do so (Sahih al-Bukhari 1597)."
+    },
+    "U4": {
+      "id": "U4",
+      "title": "Pray at Maqam Ibrahim",
+      "place": "Behind Maqam Ibrahim",
+      "do": "Say the verse as you walk to Maqam Ibrahim. Stand behind it, facing the Kaaba. Pray two rak'ahs.",
+      "child": "We pray two short rak'ahs near the place where Ibrahim stood.",
+      "duas": [
+        "D09"
+      ],
+      "steps": [],
+      "none": null,
+      "count": "2 rak'ahs",
+      "way": "The Prophet ﷺ put the Maqam between himself and the Kaaba, and recited al-Kafirun and al-Ikhlas (Sahih Muslim 1218).",
+      "level": "Recommended or obligatory, depending on the school.",
+      "women": null,
+      "men": null,
+      "schools": "Obligatory for the Hanafis and recommended for the Shafi'is. The sources read disagree about the Malikis and Hanbalis.",
+      "story": null,
+      "choice": null,
+      "note": "If it is crowded, pray anywhere in the mosque (DAI)."
+    },
+    "U5": {
+      "id": "U5",
+      "title": "Drink Zamzam",
+      "place": "The Zamzam water stations",
+      "do": "Drink some Zamzam water. Make your own dua. Then get ready for sa'i.",
+      "child": "We drink the special water of Zamzam and ask Allah for good things.",
+      "duas": [],
+      "steps": [],
+      "none": "Drinking Zamzam",
+      "count": null,
+      "way": "The Prophet ﷺ drank Zamzam (Sahih al-Bukhari 1637). In Jabir's account this was after the tawaf on the 10th (Sahih Muslim 1218).",
+      "level": "Recommended. It is not one of the required rites.",
+      "women": null,
+      "men": null,
+      "schools": null,
+      "story": "Hajar and her baby Ismail were in a valley with no water, and the water of Zamzam came to them there (Sahih al-Bukhari 3364).",
+      "choice": null,
+      "note": null
+    },
+    "U6": {
+      "id": "U6",
+      "title": "Sa'i between Safa and Marwah",
+      "place": "From Safa to Marwah",
+      "do": "Climb Safa, face the Kaaba and say the dhikr. Walk to Marwah and do the same: that is one. Go on until seven, ending at Marwah.",
+      "child": "We walk where Hajar searched for water for her baby.",
+      "duas": [
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "steps": [],
+      "none": "Each separate length of sa'i",
+      "count": "7 lengths; Safa to Marwah is 1, Marwah to Safa is 2, and the 7th ends at Marwah",
+      "way": "The Prophet ﷺ began at Safa, said the dhikr three times with dua in between, hurried in the valley floor, and did the same at Marwah (Sahih Muslim 1218).",
+      "level": "Essential or obligatory, depending on the school.",
+      "women": "Women walk at a normal pace between the green markers (DAI).",
+      "men": "Men hurry between the green markers, which show the old valley floor.",
+      "schools": "Obligatory for the Hanafis; essential for the Malikis and Shafi'is; the sources read disagree about the Hanbalis (KE, IQA).",
+      "story": "Hajar went between the two hills seven times looking for help. The Prophet ﷺ said this is why people walk between them (Sahih al-Bukhari 3364).",
+      "choice": null,
+      "note": null
+    },
+    "U7": {
+      "id": "U7",
+      "title": "Cut or shave the hair",
+      "place": "Near Marwah",
+      "do": "Men shave the head or shorten the hair all over. Women cut a small piece from the ends. Your Umrah is complete and ihram ends.",
+      "child": "A little haircut, and our Umrah is finished!",
+      "duas": [],
+      "steps": [],
+      "none": "Cutting or shaving the hair",
+      "count": null,
+      "way": "The Prophet ﷺ prayed three times for those who shave and once for those who shorten (Sahih Muslim 1302, 1303).",
+      "level": "Essential or obligatory, depending on the school.",
+      "women": "Women do not shave; they only shorten (Sunan Abi Dawud 1985). About a fingertip length (DAI, IQA).",
+      "men": null,
+      "schools": "Essential for the Shafi'is and obligatory for the others. The smallest amount that counts differs (KE).",
+      "story": null,
+      "choice": null,
+      "note": "Before Hajj in tamattu', shortening leaves hair to shave on the 10th. Jabir says the companions shortened theirs (Sahih Muslim 1218)."
+    },
+    "H0": {
+      "id": "H0",
+      "title": "Umrah first",
+      "place": "Makkah",
+      "do": "This journey is the tamattu' Hajj: a full Umrah, a rest, then Hajj. Do the Umrah first. Then you leave ihram until the 8th.",
+      "child": "First Umrah, then a rest, then Hajj.",
+      "duas": [],
+      "steps": [
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U6",
+        "U7"
+      ],
+      "none": null,
+      "count": null,
+      "way": "On his farewell Hajj the Prophet ﷺ told the companions who had not brought sacrificial animals to make it an Umrah and leave ihram. He said that if he had not brought his own animals he would have done the same (Sahih Muslim 1218; Sahih al-Bukhari 1651, 1785).",
+      "level": "All three ways of doing Hajj are valid.",
+      "women": null,
+      "men": null,
+      "schools": "The three ways are tamattu', qiran and ifrad. The preferred one is tamattu' for the Hanbalis, qiran for the Hanafis, and ifrad for the Malikis and Shafi'is (Dar al-Ifta 11852).",
+      "story": null,
+      "choice": null,
+      "note": "Which one the Prophet ﷺ performed is discussed, as reports describe it differently. Anas heard him call out for Umrah and Hajj together, which is qiran (Sahih Muslim 1232), and many scholars prefer that view."
+    },
+    "H1": {
+      "id": "H1",
+      "title": "The 8th: ihram again, and Mina",
+      "place": "Makkah, then Mina",
+      "do": "Enter ihram again where you are staying, this time for Hajj. Go to Mina. Pray there and stay the night.",
+      "child": "We put on ihram again and camp in the tents of Mina.",
+      "duas": [
+        "D02",
+        "D03"
+      ],
+      "steps": [],
+      "none": "Mina on the 8th",
+      "count": null,
+      "way": "On the 8th the companions entered ihram for Hajj. The Prophet ﷺ prayed Dhuhr, Asr, Maghrib, Isha and Fajr in Mina, and left after sunrise (Sahih Muslim 1218).",
+      "level": "Ihram is essential. The night in Mina before Arafat is recommended in all four schools.",
+      "women": null,
+      "men": null,
+      "schools": null,
+      "story": null,
+      "choice": null,
+      "note": "Travellers shorten the four-rak'ah prayers to two, each at its own time (MMI, DAI). People who live in or near Makkah should ask, because schools differ (Dar al-Ifta 16078)."
+    },
+    "H2": {
+      "id": "H2",
+      "title": "The 9th: Arafat",
+      "place": "The plain of Arafat",
+      "do": "Go inside Arafat's marked boundaries. Pray Dhuhr and Asr together. Then face the qiblah, raise your hands and make dua. Stay until the sun has set.",
+      "child": "We stand and ask Allah for everything in our hearts.",
+      "duas": [
+        "D03",
+        "D13"
+      ],
+      "steps": [],
+      "none": "The rest of the day at Arafat",
+      "count": null,
+      "way": "The Prophet ﷺ prayed the two prayers together, then stood facing the qiblah until the sun had set (Sahih Muslim 1218). He said, \"All of Arafat is a place of standing\", so there is no need to climb the hill.",
+      "level": "Essential in all four schools. \"Hajj is Arafah\" (Jami' at-Tirmidhi 889). Someone who misses it misses the Hajj. Standing outside the boundaries does not count (IQA 34293). Someone who arrives late can still stand at any time before dawn on the 10th (KE).",
+      "women": null,
+      "men": null,
+      "schools": "Staying past sunset is obligatory for the Hanafis and Hanbalis. For the Malikis some part of the night is essential. The Shafi'is recommend it (KE). In a tent, the Hanafis pray Dhuhr and Asr each at its own time (islamqa.org 22144).",
+      "story": "The verse \"This day I have perfected your religion for you\" (Quran 5:3) came down while the Prophet ﷺ was standing at Arafat (Sahih al-Bukhari 45).",
+      "choice": null,
+      "note": "For most scholars, part of Namirah mosque is outside Arafat. Signs show the line (islamweb.net 193141)."
+    },
+    "H3": {
+      "id": "H3",
+      "title": "The night at Muzdalifah",
+      "place": "Muzdalifah, under the open sky",
+      "do": "Pray Maghrib and Isha together. Pick up seven small pebbles and rest. After Fajr, remember Allah until the sky is bright.",
+      "child": "We sleep under the stars and find little pebbles.",
+      "duas": [],
+      "steps": [],
+      "none": "Muzdalifah",
+      "count": "7 pebbles for the 10th",
+      "way": "The Prophet ﷺ joined the two prayers, slept, prayed Fajr, then stood at al-Mash'ar al-Haram in dua, takbir and \"la ilaha illa Allah\" until it was very bright. He left before sunrise (Sahih Muslim 1218; Quran 2:198).",
+      "level": "Obligatory in all four schools; how long to stay differs.",
+      "women": "Women, and anyone weak, may leave late in the night, after the middle of it (Sahih al-Bukhari 1676, 1679; KE).",
+      "men": null,
+      "schools": "For the Hanafis the key time is between Fajr and sunrise. For the Shafi'is and Hanbalis it is being there after midnight. For the Malikis it is a stop long enough to unload (KE).",
+      "story": null,
+      "choice": null,
+      "note": "Pebbles can be collected here or elsewhere (DAI). They should be small, like pebbles flicked with the fingers, and the Prophet ﷺ warned against going to extremes (Sunan Ibn Majah 3029)."
+    },
+    "H4": {
+      "id": "H4",
+      "title": "The 10th: Jamrat al-Aqabah",
+      "place": "The Jamarat, Mina",
+      "do": "Go to the largest pillar only. Throw seven pebbles into the basin around it, one at a time. Say the takbir with each one. If one misses the basin, throw another.",
+      "child": "We throw seven little pebbles and say Allahu akbar each time.",
+      "duas": [
+        "D14"
+      ],
+      "steps": [],
+      "none": null,
+      "count": "7 pebbles",
+      "way": "The Prophet ﷺ threw seven small pebbles, saying the takbir with each (Sahih Muslim 1218). He kept saying the talbiyah until he reached this point (Sahih Muslim 1281).",
+      "level": "Obligatory in all four schools.",
+      "women": null,
+      "men": null,
+      "schools": "The earliest time is dawn for the Hanafis and Malikis, and after midnight for the Shafi'is and Hanbalis (KE). Most continue the talbiyah until this stoning; the Malikis stop it after midday on the 9th (KE).",
+      "story": null,
+      "choice": null,
+      "note": "This is an act of worship and obedience. The pillar is a marker, not a person or a devil. What counts is that each pebble falls into the basin; it need not hit the pillar (IQA 126231). Pilgrims follow the time given to their group (MMI). There is no standing dua after this one."
+    },
+    "H5": {
+      "id": "H5",
+      "title": "The 10th: the sacrifice",
+      "place": "Mina, at the sacrifice office",
+      "do": "Tamattu' includes a sacrifice. Most pilgrims appoint someone to do it for them. The meat feeds people, including the poor.",
+      "child": "Food is shared with people who need it, for the sake of Allah.",
+      "duas": [
+        "D15"
+      ],
+      "steps": [],
+      "none": null,
+      "count": null,
+      "way": "The Prophet ﷺ sacrificed after the stoning (Sahih Muslim 1218). \"It is not their meat or their blood that reaches Allah, but your piety\" (Quran 22:37, paraphrased).",
+      "level": "Obligatory for tamattu' and qiran (Quran 2:196).",
+      "women": null,
+      "men": null,
+      "schools": null,
+      "story": null,
+      "choice": null,
+      "note": "Someone who cannot find or afford an animal fasts three days during Hajj and seven after going home (Quran 2:196). It does not apply to those who live by the Sacred Mosque (Quran 2:196)."
+    },
+    "H6": {
+      "id": "H6",
+      "title": "The 10th: cut or shave the hair",
+      "place": "Mina",
+      "do": "Men shave the head or shorten the hair. Women cut a small piece from the ends. Now most ihram rules end.",
+      "child": "Another haircut. We can wear our normal clothes again.",
+      "duas": [],
+      "steps": [],
+      "none": "Cutting or shaving the hair",
+      "count": null,
+      "way": "The Prophet ﷺ prayed most for those who shave (Sahih al-Bukhari 1727). When people asked him about doing the acts of this day in another order, he said, \"Do it, there is no harm\" (Sahih al-Bukhari 1736).",
+      "level": "Essential for the Shafi'is and obligatory for the others.",
+      "women": "Women only shorten, about a fingertip length (Sunan Abi Dawud 1985; DAI).",
+      "men": null,
+      "schools": "Some schools require a sacrifice from someone who does certain acts of the 10th out of order; others do not (KE).",
+      "story": null,
+      "choice": null,
+      "note": "Marital relations are still not allowed until the next tawaf and sa'i are done (DAI). For some, perfume also waits, and for the Malikis hunting does too (KE)."
+    },
+    "H7": {
+      "id": "H7",
+      "title": "The 10th: tawaf al-ifadah and sa'i",
+      "place": "Masjid al-Haram, Makkah",
+      "do": "Walk around the Kaaba seven times and pray two rak'ahs. Then do the sa'i of Hajj, seven lengths. Now ihram ends completely. This tawaf can be later than the 10th, but aim for the 12th.",
+      "child": "We go back to the Kaaba for the big tawaf of Hajj.",
+      "duas": [
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "steps": [],
+      "none": null,
+      "count": "7 circuits, 2 rak'ahs, 7 lengths",
+      "way": "The Prophet ﷺ went to the House on the 10th (Sahih Muslim 1218). Those who had done Umrah first did a second sa'i for their Hajj (Sahih al-Bukhari 1572).",
+      "level": "This tawaf is essential in all four schools (Quran 22:29). The sa'i is essential or obligatory, as in U6.",
+      "women": "A woman on her period waits until it ends before this tawaf. Someone who cannot wait should ask a scholar.",
+      "men": null,
+      "schools": "After the 12th, Abu Hanifa requires a sacrifice for the delay. For the Malikis that comes only after the month of Dhul-Hijjah has ended. The Shafi'is and Hanbalis require nothing (KE; Dar al-Ifta 21931).",
+      "story": null,
+      "choice": null,
+      "note": "After most ihram rules have ended, this tawaf is done in ordinary clothes. Zamzam afterwards is recommended."
+    },
+    "H8": {
+      "id": "H8",
+      "title": "The 11th to 13th: the three jamarat",
+      "place": "Mina and the Jamarat",
+      "do": "After midday, throw seven pebbles into the basin of the small pillar, then the middle, then the largest. If one misses, throw another. Make dua after the first two, but not after the last. Stay the nights in Mina.",
+      "child": "Each day we visit all three pillars, small, middle and big.",
+      "duas": [
+        "D14",
+        "D16"
+      ],
+      "steps": [],
+      "none": "After the small and the middle jamrah",
+      "count": "7 at each pillar, 21 a day; 49 in all for leaving on the 12th, 70 for the 13th",
+      "way": "Ibn Umar threw seven at the first, stood a long time in dua facing the qiblah, did the same at the second, then threw at the last and did not stop. He said he saw the Prophet ﷺ do it this way (Sahih al-Bukhari 1751). On these days the Prophet ﷺ threw after midday (Sahih Muslim 1299).",
+      "level": "The stoning is obligatory in all four schools. The nights in Mina are obligatory for three and recommended for the Hanafis (KE).",
+      "women": null,
+      "men": null,
+      "schools": "Most say the throwing starts after midday. Some scholars allow it earlier (KE; Dar al-Ifta 13488).",
+      "story": null,
+      "choice": "Leaving on the 12th or staying for the 13th are both allowed (Quran 2:203). Most scholars say to leave before sunset on the 12th; the Hanafis allow until dawn (KE).",
+      "note": "These are days of eating, drinking and remembering Allah (Sahih Muslim 1141; Sunan Abi Dawud 2813). Pilgrims follow the time given to their group (MMI)."
+    },
+    "H9": {
+      "id": "H9",
+      "title": "Farewell tawaf",
+      "place": "Masjid al-Haram, Makkah",
+      "do": "Walk around the Kaaba seven times. Make it the last thing you do in Makkah. Then travel home, remembering Allah.",
+      "child": "One last tawaf, and we say goodbye to the Kaaba.",
+      "duas": [
+        "D07",
+        "D08",
+        "D06",
+        "D17"
+      ],
+      "steps": [],
+      "none": "Farewell tawaf",
+      "count": "7 circuits",
+      "way": "The Prophet ﷺ said that no one should leave until the last thing they do is at the House (Sahih Muslim 1327).",
+      "level": "Obligatory for the Hanafis, Shafi'is and Hanbalis; recommended for the Malikis (KE).",
+      "women": "A woman on her period is excused (Sahih al-Bukhari 1755).",
+      "men": null,
+      "schools": null,
+      "story": null,
+      "choice": null,
+      "note": "It has no sa'i. \"An accepted Hajj has no reward but Paradise\" (Sahih al-Bukhari 1773, paraphrased). Only Allah knows whose Hajj is accepted."
+    }
+  },
+  "none": {
+    "Each separate circuit of tawaf": {
+      "says": "No fixed dua for circuit 1, 2, 3 and so on. Make your own dua, remember Allah or recite Quran.",
+      "basis": "Only the takbir at the Black Stone and the dua after the Yemeni Corner were found in the hadith collections checked. No source was found for the booklets that print one dua per circuit."
+    },
+    "Each separate length of sa'i": {
+      "says": "No fixed dua for each length. Make your own dua as you walk. The dhikr is said on the hills.",
+      "basis": "Sahih Muslim 1218"
+    },
+    "First sight of the Kaaba": {
+      "says": "Scholars do not agree on set words for this moment. You may make your own dua.",
+      "basis": "islamweb.net 90329: the report that dua is accepted at first sight is weak. One book of duas for pilgrims gives a short dua for this moment and calls its chain sound (shamela.ws 37585)"
+    },
+    "Drinking Zamzam": {
+      "says": "No fixed words from the Prophet ﷺ. Drink with a good intention and make your own dua.",
+      "basis": "Sunan Ibn Majah 3062, \"Zamzam water is for what it is drunk for\": al-Albani sahih, al-Arna'ut and Zubair Ali Zai weak"
+    },
+    "Mina on the 8th": {
+      "says": "No specific dua. Keep saying the talbiyah.",
+      "basis": "No specific dua was found in the sources checked"
+    },
+    "The rest of the day at Arafat": {
+      "says": "Beyond the words for this day, nothing is fixed. Ask Allah for anything good, in your own words, for as long as you can.",
+      "basis": "Sahih Muslim 1218: the Prophet ﷺ stood facing the qiblah until sunset"
+    },
+    "Muzdalifah": {
+      "says": "Praise Allah, say the takbir and \"la ilaha illa Allah\", and make your own dua until the sky is bright. No fixed text.",
+      "basis": "Quran 2:198; Sahih Muslim 1218"
+    },
+    "After the small and the middle jamrah": {
+      "says": "Face the qiblah, raise your hands and make a long dua of your own. None after the last (Aqabah).",
+      "basis": "Sahih al-Bukhari 1751"
+    },
+    "Cutting or shaving the hair": {
+      "says": "No specific dua for the pilgrim.",
+      "basis": "The Prophet ﷺ prayed for those who shave and those who shorten: Sahih al-Bukhari 1727"
+    },
+    "Farewell tawaf": {
+      "says": "The same as any tawaf.",
+      "basis": "No specific dua was found in the sources checked"
+    }
+  },
+  "people": {
+    "P1": {
+      "id": "P1",
+      "step": "U1",
+      "who": "Farida",
+      "says": [
+        {
+          "who": "Farida",
+          "says": "Assalamu alaykum! I'm Farida. This is my first Umrah. My mother is resting on the bus, and I keep forgetting things."
+        }
+      ],
+      "end": [
+        {
+          "who": "Farida",
+          "says": "Before. I'll remember that one. Thank you!"
+        }
+      ],
+      "ask": {
+        "question": "Where do I enter ihram?",
+        "answers": [
+          {
+            "text": "After I pass the miqat",
+            "right": false
+          },
+          {
+            "text": "Before I pass the miqat",
+            "right": true
+          }
+        ],
+        "right": "Before you pass it. That is why we stop here.",
+        "hint": "The miqat is a boundary point. We stop at it for a reason."
+      }
+    },
+    "P2": {
+      "id": "P2",
+      "step": "U2",
+      "who": "Kamal and Noor",
+      "says": [
+        {
+          "who": "Kamal",
+          "says": "Assalamu alaykum. I'm Kamal, and this is Noor. She counts everything."
+        },
+        {
+          "who": "Noor",
+          "says": "Two hundred and six steps from the bus! What do I count next?"
+        }
+      ],
+      "end": [
+        {
+          "who": "Noor",
+          "says": "Seven. I have enough fingers!"
+        }
+      ],
+      "ask": {
+        "question": "How many times do we walk around the Kaaba?",
+        "answers": [
+          {
+            "text": "5",
+            "right": false
+          },
+          {
+            "text": "7",
+            "right": true
+          },
+          {
+            "text": "10",
+            "right": false
+          }
+        ],
+        "right": "Seven. We start level with the Black Stone.",
+        "hint": "It is more than five and fewer than ten."
+      }
+    },
+    "P3": {
+      "id": "P3",
+      "step": "U5",
+      "who": "Rashid",
+      "says": [
+        {
+          "who": "Rashid",
+          "says": "Assalamu alaykum. I'm Rashid. I carried letters for forty years. Now I am the one who has arrived."
+        }
+      ],
+      "end": [
+        {
+          "who": "Rashid",
+          "says": "Thank you. I will put that in my next letter home."
+        }
+      ],
+      "ask": {
+        "question": "Do you know the story of this water?",
+        "answers": [
+          {
+            "text": "It came to Hajar and her baby",
+            "right": true
+          },
+          {
+            "text": "It was carried from a river",
+            "right": false
+          }
+        ],
+        "right": "Hajar and baby Ismail were in a valley with no water, and Zamzam came to them there.",
+        "hint": "Think of a mother and her baby, in a valley with no water."
+      }
+    },
+    "P4": {
+      "id": "P4",
+      "step": "U6",
+      "who": "Noor",
+      "says": [
+        {
+          "who": "Noor",
+          "says": "Safa to Marwah. Is that one, or half of one?"
+        }
+      ],
+      "end": [
+        {
+          "who": "Noor",
+          "says": "One! Then I end on the other side."
+        }
+      ],
+      "ask": {
+        "question": "What do I tell her?",
+        "answers": [
+          {
+            "text": "Half",
+            "right": false
+          },
+          {
+            "text": "One",
+            "right": true
+          }
+        ],
+        "right": "One. Marwah back to Safa is two, and the seventh ends at Marwah.",
+        "hint": "Count each walk from one hill to the other."
+      }
+    },
+    "P5": {
+      "id": "P5",
+      "step": "U7",
+      "who": "Farida",
+      "says": [
+        {
+          "who": "Farida",
+          "says": "I forgot some words in tawaf. Then I remembered that no set words are established for each circuit. So I used my own."
+        }
+      ],
+      "end": [
+        {
+          "who": "Farida",
+          "says": "My mother did the same."
+        }
+      ],
+      "ask": null
+    },
+    "P6": {
+      "id": "P6",
+      "step": "H1",
+      "who": "Farida",
+      "says": [
+        {
+          "who": "Farida",
+          "says": "I wrote the days on my hand, and then I washed my hands."
+        }
+      ],
+      "end": [
+        {
+          "who": "Farida",
+          "says": "Arafat. This time I'll use paper."
+        }
+      ],
+      "ask": {
+        "question": "Where do we go tomorrow?",
+        "answers": [
+          {
+            "text": "The Jamarat",
+            "right": false
+          },
+          {
+            "text": "Arafat",
+            "right": true
+          }
+        ],
+        "right": "Arafat, on the 9th. We leave after sunrise.",
+        "hint": "The Jamarat come on the 10th."
+      }
+    },
+    "P7": {
+      "id": "P7",
+      "step": "H2",
+      "who": "Rashid",
+      "says": [
+        {
+          "who": "Rashid",
+          "says": "My grandsons want to push me up that hill."
+        }
+      ],
+      "end": [
+        {
+          "who": "Rashid",
+          "says": "Good. Then I'll stay here and make my dua."
+        }
+      ],
+      "ask": {
+        "question": "Do I need to go up?",
+        "answers": [
+          {
+            "text": "No",
+            "right": true
+          },
+          {
+            "text": "Yes",
+            "right": false
+          }
+        ],
+        "right": "No. The Prophet ﷺ said, \"All of Arafat is a place of standing.\"",
+        "hint": "The hill is not the only place that counts."
+      }
+    },
+    "P8": {
+      "id": "P8",
+      "step": "H3",
+      "who": "Noor",
+      "says": [
+        {
+          "who": "Noor",
+          "says": "Look! This is the biggest stone here!"
+        }
+      ],
+      "end": [
+        {
+          "who": "Noor",
+          "says": "Goodbye, big stone. You can stay here."
+        }
+      ],
+      "ask": {
+        "question": "Is it a good one for the Jamarat?",
+        "answers": [
+          {
+            "text": "Yes, bigger is better",
+            "right": false
+          },
+          {
+            "text": "No, a small one is right",
+            "right": true
+          }
+        ],
+        "right": "Small, like a pebble flicked with the fingers. The Prophet ﷺ warned against going to extremes.",
+        "hint": "Think of a pebble you could flick with your fingers."
+      }
+    },
+    "P9": {
+      "id": "P9",
+      "step": "H5",
+      "who": "Kamal and Noor",
+      "says": [
+        {
+          "who": "Kamal",
+          "says": "Noor asked where the meat goes. I told her it feeds people, including the poor."
+        }
+      ],
+      "end": [
+        {
+          "who": "Noor",
+          "says": "I want to carry a box too."
+        }
+      ],
+      "ask": null
+    },
+    "P10": {
+      "id": "P10",
+      "step": "H7",
+      "who": "Noor and Kamal",
+      "says": [
+        {
+          "who": "Noor",
+          "says": "Seven circuits, two rak'ahs, seven lengths. I don't need my fingers now."
+        }
+      ],
+      "end": [
+        {
+          "who": "Kamal",
+          "says": "I still need mine."
+        }
+      ],
+      "ask": null
+    },
+    "P11": {
+      "id": "P11",
+      "step": "H8",
+      "who": "Farida",
+      "says": [
+        {
+          "who": "Farida",
+          "says": "Three pillars, and my mother is asking me the order."
+        }
+      ],
+      "end": [
+        {
+          "who": "Farida",
+          "says": "At the start I was afraid of forgetting. Now people ask me, and I know."
+        }
+      ],
+      "ask": {
+        "question": "Which one do we begin with?",
+        "answers": [
+          {
+            "text": "The largest",
+            "right": false
+          },
+          {
+            "text": "The small one",
+            "right": true
+          }
+        ],
+        "right": "The small one, then the middle, then the largest.",
+        "hint": "On the 10th we went to the largest only. These days are different."
+      }
+    },
+    "P12": {
+      "id": "P12",
+      "step": "H9",
+      "who": "Rashid",
+      "says": [
+        {
+          "who": "Rashid",
+          "says": "I have one letter left to write. But first, there is one more thing to do here."
+        }
+      ],
+      "end": [
+        {
+          "who": "Rashid",
+          "says": "Then I'll go slowly. My letter is short: I am on my way."
+        }
+      ],
+      "ask": {
+        "question": "What should be the last thing we do in Makkah?",
+        "answers": [
+          {
+            "text": "Sa'i",
+            "right": false
+          },
+          {
+            "text": "Tawaf",
+            "right": true
+          }
+        ],
+        "right": "Tawaf. The Prophet ﷺ said the last thing should be at the House.",
+        "hint": "This time there is no sa'i."
+      }
+    }
+  },
+  "places": {
+    "L1": {
+      "id": "L1",
+      "step": "U1",
+      "title": "The washing place",
+      "text": "Asma bint Umays had just given birth. The Prophet ﷺ told her to wash and enter ihram.",
+      "source": "Sahih Muslim 1218"
+    },
+    "L2": {
+      "id": "L2",
+      "step": "U2",
+      "title": "The House",
+      "text": "Ibrahim and his son Ismail raised the foundations of this House.",
+      "source": "Quran 2:127"
+    },
+    "L3": {
+      "id": "L3",
+      "step": "U4",
+      "title": "The Black Stone",
+      "text": "Umar said he knew it was only a stone. He kissed it because he saw the Prophet ﷺ do so.",
+      "source": "Sahih al-Bukhari 1597"
+    },
+    "L4": {
+      "id": "L4",
+      "step": "U5",
+      "title": "The low curved wall",
+      "text": "Part of the Hijr, inside this wall, belongs to the House. That is why tawaf goes round the outside of it.",
+      "source": "Sahih Muslim 1333"
+    },
+    "L5": {
+      "id": "L5",
+      "step": "U6",
+      "title": "Why we begin at Safa",
+      "text": "The Quran names Safa first. The Prophet ﷺ said, \"I begin with what Allah began with.\"",
+      "source": "Quran 2:158; Sahih Muslim 1218"
+    },
+    "L6": {
+      "id": "L6",
+      "step": "H1",
+      "title": "Three ways to do Hajj",
+      "text": "There are three ways, and all are valid. We are learning tamattu': Umrah first, a rest, then Hajj.",
+      "source": "Dar al-Ifta 11852"
+    },
+    "L7": {
+      "id": "L7",
+      "step": "H1",
+      "title": "Prayers in Mina",
+      "text": "Here travellers shorten the prayers of four rak'ahs to two, each at its own time. People from Makkah should ask, because schools differ.",
+      "source": "Ministry of Hajj Mina guide; Dar al-Ifta"
+    },
+    "L8": {
+      "id": "L8",
+      "step": "H2",
+      "title": "A verse that came down here",
+      "text": "\"This day I have perfected your religion for you.\" This verse came down while the Prophet ﷺ was standing at Arafat.",
+      "source": "Quran 5:3; Sahih al-Bukhari 45"
+    },
+    "L9": {
+      "id": "L9",
+      "step": "H3",
+      "title": "A quiet night",
+      "text": "The Prophet ﷺ slept at Muzdalifah and prayed Fajr. Then he stood in dua until it was very bright.",
+      "source": "Sahih Muslim 1218"
+    },
+    "L10": {
+      "id": "L10",
+      "step": "H5",
+      "title": "What reaches Allah",
+      "text": "It is not the meat or the blood that reaches Allah, but your piety.",
+      "source": "Quran 22:37, paraphrased"
+    },
+    "L11": {
+      "id": "L11",
+      "step": "H6",
+      "title": "\"There is no harm\"",
+      "text": "People asked the Prophet ﷺ about doing the acts of this day in another order. He said, \"Do it, there is no harm.\" Schools differ on whether a sacrifice is then due.",
+      "source": "Sahih al-Bukhari 1736"
+    },
+    "L12": {
+      "id": "L12",
+      "step": "H8",
+      "title": "A place to stop",
+      "text": "Ibn Umar stood a long time in dua after the first pillar, and again after the second.",
+      "source": "Sahih al-Bukhari 1751"
+    }
+  }
+}

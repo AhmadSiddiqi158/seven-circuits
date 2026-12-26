@@ -1,0 +1,13 @@
+# Nothing goes to the build unless it is listed here.
+*
+!package.json
+!package-lock.json
+!index.html
+!vite.config.ts
+!tsconfig.json
+!public
+!src
+!server
+!scripts/check-build.mjs
+**/.DS_Store
+**/.env*

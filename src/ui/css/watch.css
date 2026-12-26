@@ -1,0 +1,176 @@
+/* The film player. The picture is the canvas behind it, so only the words and controls have a background. */
+.watch {
+  display: grid; overflow: hidden; background: none;
+  grid-template: "scene" minmax(calc(120px + 3.5rem), 1fr) "words" minmax(0, auto) "controls" auto / minmax(0, 1fr);
+}
+.watch-scene { grid-area: scene; cursor: pointer; }
+.watch-cover { grid-area: scene; position: relative; display: grid; min-height: 0; overflow: hidden; background: var(--page); pointer-events: none; transition: opacity .25s; }
+.watch-cover.off { opacity: 0; }
+.watch-cover > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.watch-loading { position: relative; place-self: end center; margin-bottom: 1.25rem !important; padding: .25rem .875rem !important; border-radius: .625rem; background: var(--surface); font-weight: 600; }
+/* The first thing the Tab key finds. */
+.watch-skip { position: absolute; z-index: 3; top: var(--edge-t); left: 50%; translate: -50% 0; }
+.watch-skip:not(:focus) { opacity: 0; pointer-events: none; }
+
+.watch-top { grid-area: scene; z-index: 1; align-self: start; display: flex; align-items: flex-start; justify-content: space-between; gap: .5rem; padding: var(--edge-t) max(.5rem, var(--safe-right)) 0 max(.5rem, var(--safe-left)); pointer-events: none; }
+.watch-top .btn { flex: none; min-width: 2.75rem; padding-inline: .5rem; pointer-events: auto; }
+.watch-card { flex: 1; min-width: 0; max-width: 26rem; padding: .3125rem .625rem .375rem; border-radius: .625rem; background: var(--surface); box-shadow: 0 0 0 1px var(--rule); text-align: center; }
+.watch-title { font: 700 1.0625rem/1.375rem var(--font-title); text-wrap: balance; }
+.watch-short { display: none; }
+.watch-card .band { height: .9375rem; margin-top: .1875rem; }
+.watch-count { font-size: .9375rem; font-weight: 600; line-height: 1.25rem; }
+
+.watch-words { grid-area: words; display: grid; align-content: start; gap: .5rem; padding: .75rem var(--edge-r) .25rem var(--edge-l); overflow: hidden auto; overscroll-behavior: contain; background: var(--surface); }
+.watch-words > * { width: 100%; max-width: 40rem; justify-self: center; }
+.watch-caption { font-size: 1rem; line-height: 1.5rem; text-wrap: pretty; }
+.watch-late { font-weight: 600; }
+.is-late .watch-caption:not(.watch-late), .is-late .watch-dua { display: none; }
+.watch-dua { display: grid; gap: .25rem; padding: .625rem .75rem .75rem; border-radius: .75rem; background: var(--page); }
+.watch-dua-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 .75rem; }
+.watch-dua h2 { font-size: 1.0625rem; line-height: 1.5rem; }
+.watch-dua .status { font-size: .9375rem; }
+.watch-dua .status .icon { width: 1.125rem; height: 1.125rem; }
+.watch-dua .soft { font-size: .9375rem; line-height: 1.375rem; }
+.watch-dua .arabic { margin: 0 !important; padding: 0; background: none; }
+.watch-dua .arabic p { font-size: calc(2.125rem * var(--arabic-scale)); line-height: 1.85; }
+.watch-dua .arabic.long p { font-size: calc(1.75rem * var(--arabic-scale)); }
+.watch-dua .say { font-size: .9375rem; line-height: 1.3125rem; }
+.watch-dua .meaning { font-size: 1rem; line-height: 1.375rem; }
+/* A strip of its own at the foot of the panel, so it never lies over the words. */
+.watch-more { position: sticky; bottom: -.25rem; display: none; justify-self: stretch; justify-content: center; margin: 0; padding-block: .125rem .25rem; border-top: 1px solid var(--rule); background: var(--page); visibility: hidden; }
+.is-long .watch-more { display: flex; }
+.has-more .watch-more { visibility: visible; }
+.watch-more > span { display: flex; align-items: center; gap: .25rem; color: var(--ink-soft); font: 600 .9375rem/1.375rem var(--font-body); }
+.watch-more .icon { width: 1.125rem; height: 1.125rem; }
+
+.watch-controls { grid-area: controls; display: grid; grid-template: "parts parts" auto "buttons try" auto / auto minmax(0, 1fr); align-items: center; gap: 0 .5rem; padding: 0 var(--edge-r) var(--edge-b) var(--edge-l); background: var(--surface); }
+.watch-buttons { grid-area: buttons; display: flex; align-items: center; gap: .375rem; }
+.watch-buttons .btn { min-width: 52px; min-height: 52px; padding: .25rem; }
+.watch-buttons .watch-play { flex-direction: column; gap: 0; min-width: 64px; font-size: .8125rem; line-height: 1rem; }
+.watch-play > span { display: grid; }
+.watch-time { display: none; }
+.watch-try { grid-area: try; min-height: 52px; text-wrap: balance; }
+.watch-parts { grid-area: parts; display: flex; }
+/* A thin bar in a tall touch area. Long steps give up room so that short ones can be pressed. */
+.watch-part { display: grid; align-items: center; flex: 1 1 0; min-width: calc(24px / var(--text-zoom, 1)); height: 44px; padding: 0 1.5px; border: 0; border-radius: .25rem; background: none; cursor: pointer; }
+.part-bar { display: block; height: 6px; overflow: hidden; border-radius: 3px; background: var(--line); }
+.part-done { display: block; height: 100%; background: var(--action); transform-origin: 0 50%; scale: 0 1; }
+.watch-part[aria-current] .part-bar { height: 10px; border-radius: 5px; }
+@media (hover: hover) { .watch-part:hover .part-bar { height: 10px; border-radius: 5px; } }
+
+/* Phones: the title is one line with the band as its hem, and the other controls lie over the foot of the picture. */
+@media (max-width: 43.99rem), (max-height: 30rem) {
+  .watch { grid-template: "scene scene" minmax(calc(120px + 3.5rem), 1fr) "words words" minmax(0, auto) "play parts" auto / auto minmax(0, 1fr); }
+  .watch::before { content: ""; grid-area: play / play / parts / parts; background: var(--surface); }
+  .watch-top { justify-content: space-between; }
+  .watch-card { position: relative; display: flex; flex: 0 1 auto; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0 .375rem; min-height: 2.125rem; padding: .3125rem .75rem; overflow: hidden; }
+  .watch-card:has(.band:not([hidden])) { padding-bottom: calc(.25rem + 9px); }
+  .watch-card .band { position: absolute; inset: auto 0 0; height: 9px; margin: 0; border-width: 1px 0 0; border-radius: 0; }
+  .watch-name, .watch-unit { display: none; }
+  .watch-short { display: inline; }
+  .watch-card:has(.watch-count:not([hidden])) .watch-short::after { content: ","; }
+  .watch-card:has(.watch-count:not([hidden], [data-note=""])) .watch-title { display: none; } /* "Umrah: tawaf, 7 circuits" says it all */
+  .watch-caption { display: grid; grid-template-rows: minmax(3rem, auto); } /* a min-height would let a long caption be cut off */
+
+  .watch-controls, .watch-buttons { display: contents; }
+  .watch-buttons .watch-play { grid-area: play; align-self: start; width: 44px; min-width: 0; min-height: 44px; margin: 0 .5rem var(--edge-b) var(--edge-l); padding: 0; }
+  .watch-controls .icon { width: 24px; height: 24px; }
+  .watch-play:not(.btn-main) > :last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .watch-buttons .watch-play.btn-main { width: auto; max-width: 80px; padding-inline: .5rem; font-size: 1rem; line-height: 1.25rem; white-space: nowrap; }
+  .watch-play.btn-main > :first-child { display: none; }
+  .watch-parts { grid-area: parts; margin-inline-end: var(--edge-r); }
+
+  .watch-previous, .watch-following, .watch-try { grid-area: scene; z-index: 1; align-self: end; min-height: 44px; margin-bottom: .5rem; }
+  .watch-buttons :is(.watch-previous, .watch-following) { justify-self: start; width: 44px; min-width: 0; min-height: 44px; padding: 0; }
+  .watch-previous { margin-inline-start: max(.5rem, var(--safe-left)); }
+  .watch-following { margin-inline-start: calc(max(.5rem, var(--safe-left)) + 52px); }
+  .watch-try { justify-self: end; margin-inline-end: max(.5rem, var(--safe-right)); }
+
+  /* Playing: only the picture, the words and Pause. The others keep their place and their names, for screen readers. */
+  .watch-top .btn, .watch-previous, .watch-following, .watch-try { transition: opacity .2s; }
+  .is-quiet :is(.watch-top .btn, .watch-previous, .watch-following, .watch-try) { opacity: 0; pointer-events: none; }
+}
+/* Phones: every dua of the films fits at 360 by 740 without scrolling, or the film would stop at it for everyone. */
+@media (max-width: 43.99rem) {
+  .watch-top .btn-label { display: none; }
+  .watch-words { gap: .375rem; padding-top: .5rem; }
+  .watch-dua { gap: .125rem; padding: .375rem .625rem .5rem; }
+  .watch-dua h2 { font-size: 1rem; line-height: 1.375rem; }
+  .watch-dua .say { font-size: .875rem; line-height: 1.1875rem; }
+  .watch-dua .arabic.long p { line-height: 1.75; }
+}
+
+/* The narrowest phones: the ten steps of Hajj need every pixel beside "Go on". */
+@media (max-width: 22rem) {
+  .watch-buttons .watch-play { margin-inline: .5rem .25rem; }
+  .watch-buttons .watch-play.btn-main { padding-inline: .375rem; }
+  .watch-parts { margin-inline-end: .25rem; }
+}
+
+/* Phones on their side, and zoomed desktops: the picture on the left, the words on the right. */
+@media (max-height: 30rem) and (min-width: 34rem) {
+  .watch { grid-template: "scene words words" minmax(0, 1fr) "scene play parts" auto / 55% auto minmax(0, 1fr); }
+  .watch-words { padding: .5rem max(.75rem, var(--safe-right)) 0 .75rem; }
+  .watch-dua { padding: .375rem .625rem .5rem; }
+  .watch-dua .arabic p { font-size: calc(1.75rem * var(--arabic-scale)); line-height: 1.75; }
+  .watch-buttons .watch-play { margin: 0 .5rem max(.5rem, var(--safe-bottom)) .75rem; }
+  .watch-parts { margin-inline-end: max(.75rem, var(--safe-right)); }
+  .watch-top { padding-inline-end: .5rem; }
+  .watch-top .btn-label { display: none; }
+  .watch-previous, .watch-following, .watch-try { margin-bottom: max(.5rem, var(--safe-bottom)); } /* here the picture reaches the edge */
+  .watch-try { margin-inline-end: .5rem; }
+}
+/* Desktop: the dua stands beside the pilgrim, and the caption has a line of its own. */
+@media (min-width: 60rem) and (min-height: 30.01rem) {
+  .watch { grid-template: "scene" minmax(0, 1fr) "caption" auto "controls" auto / minmax(0, 1fr); }
+  .watch-top { padding: 1rem 1.25rem 0; }
+  .watch-words { display: contents; }
+  .watch-words > .watch-caption { grid-area: caption; max-width: none; padding: .75rem 1.25rem 0; background: var(--surface); font-size: 1.125rem; line-height: 1.75rem; text-align: center; }
+  .watch-words > .watch-dua { grid-area: scene; z-index: 1; place-self: center end; width: 27rem; max-height: calc(100% - 6.5rem); margin: 5.5rem 1.25rem 1rem; padding: 1rem 1.25rem 1.25rem; overflow: hidden auto; box-shadow: 0 0 0 1px var(--rule); }
+  .watch-controls { grid-template: "parts parts" auto "buttons try" auto / 1fr auto; padding: 0 1.25rem 1rem; }
+  .watch-buttons .watch-play { flex-direction: row; gap: .375rem; min-width: 7rem; font-size: 1.0625rem; line-height: 1.5rem; }
+  .watch-time { display: block; margin-inline-start: .75rem !important; color: var(--ink-soft); font-size: 1rem; font-variant-numeric: tabular-nums; }
+  .watch-try { padding-inline: 1.25rem; font-size: 1.0625rem; }
+}
+/* 200% text on a phone */
+@media (max-width: 16rem), (max-height: 30rem) and (max-width: 33.99rem) {
+  .watch { grid-template-rows: minmax(calc(120px / var(--text-zoom, 1) + 1.5rem), 1fr) minmax(0, auto) auto; }
+  .watch-top { gap: .25rem; }
+  .watch-top .btn { min-width: 2rem; min-height: 2rem; padding: .125rem; }
+  .watch-card { min-height: 0; padding: .125rem .25rem; }
+  .watch-title, .watch-count { font-size: .8125rem; line-height: 1rem; }
+  .watch-words { padding-block: .25rem 0; }
+  .watch-dua { padding: .25rem .375rem .5rem; }
+  .watch-buttons .watch-play { margin-inline-end: .25rem; }
+  .watch-buttons .watch-play.btn-main { padding-inline: .125rem; font-size: .8125rem; line-height: 1rem; }
+  .watch-try { max-width: calc(100% - 140px); padding: .125rem .25rem; font-size: .875rem; line-height: 1rem; }
+}
+
+/* Options */
+.watch-options .options span { padding-inline: .375rem; }
+.watch-options .options { grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); }
+.switch { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.75rem; font: 700 1.125rem/1.75rem var(--font-title); cursor: pointer; }
+.switch input { appearance: none; position: relative; flex: none; width: 3.25rem; height: 2rem; margin: 0; border: 2px solid var(--line); border-radius: 1rem; background: var(--surface); cursor: pointer; }
+.switch input::before { content: ""; position: absolute; top: 50%; left: .25rem; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--line); translate: 0 -50%; transition: left .15s; }
+.switch input:checked { border-color: var(--ink); background: var(--ink); }
+.switch input:checked::before { left: 1.5rem; background: var(--surface); }
+.watch-options .portraits .options { grid-template-columns: repeat(auto-fit, minmax(4rem, 1fr)); }
+.portraits .options span { flex-direction: column; justify-content: flex-end; gap: .25rem; padding: .375rem .25rem; }
+.portraits .options :checked + span::before { display: none; }
+.portrait { width: 100%; height: 4.5rem; border-radius: .375rem; background: var(--page); }
+
+/* The film in words */
+.story-body { display: grid; gap: 1rem; width: min(100%, 42rem); margin: 0 auto; padding: .5rem var(--edge-r) 2.5rem var(--edge-l); }
+.story-body > .btn { justify-self: start; }
+.story-step { display: grid; gap: .75rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.story-step h2 { scroll-margin-top: 1rem; font-size: 1.375rem; line-height: 1.75rem; }
+.story-dua { --pad: 1rem; display: grid; gap: .5rem; padding: .875rem var(--pad) 1rem; border-radius: .75rem; background: var(--surface); }
+.story-dua .arabic { background: none; }
+.story-dua h3 { font: 700 1.125rem/1.5rem var(--font-title); }
+.story-count { font-weight: 600; }
+.story-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+
+/* After the film */
+.film-end .btn-row { justify-content: space-between; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+@media (max-width: 16rem) { .pair { grid-template-columns: 1fr; } }

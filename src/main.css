@@ -1,0 +1,15 @@
+html, body { margin: 0; height: 100%; }
+/* An app, not a page: holding a finger down does not select words or open a menu. */
+.in-app { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; overscroll-behavior: none; }
+/* Never seen: its size is the iPhone's own text size. See text-size.ts. */
+.text-size { position: absolute; top: 0; left: 0; visibility: hidden; pointer-events: none; font: -apple-system-body; }
+#app { position: fixed; inset: 0; overflow: hidden; }
+.world { position: absolute; inset: 0; transition: opacity 0.25s; }
+.world[hidden] { display: none; }
+.world.is-changing { opacity: 0; transition: none; }
+.world canvas { display: block; width: 100%; height: 100%; outline-offset: -4px; touch-action: none; }
+/* Shown only when something takes long to load. */
+.loading { position: absolute; inset: 0; display: grid; place-content: center; margin: 0; padding: 24px; font: 600 1.125rem/1.75rem var(--font-body); text-align: center; color: #151b34; background: #e6edf1; }
+.ui { position: absolute; inset: 0; overflow: auto; pointer-events: none; }
+.ui > :not(.hud) { pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) { .world { transition: none; } }

@@ -1,0 +1,12 @@
+{
+  "appId": "com.ahmadsiddiqi.sevencircuits",
+  "appName": "Seven Circuits",
+  "webDir": "dist-app",
+  "backgroundColor": "#17213DFF",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "zoomEnabled": false,
+    "allowsLinkPreview": false
+  }
+}
